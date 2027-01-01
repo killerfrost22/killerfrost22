@@ -17,9 +17,8 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
 - 🏛️ **Now:** working at **UMD CSIT**
 - 🎓 **Studying:** Cyber Security at the University of Maryland, College Park 🐺
 - 🛠️ **Building:** across the stack (front end, back end and database design), plus data science and machine learning
-- 🏆 **Hackathons:** Fix Please at GullHacks 2026; MealScholar at HackUMass XIV
-- 🌱 **Learning:** Server+
-- 📍 Washington, D.C. area · APIs, coffee and soccer · `yzaojoseph+github [at] gmail.com`
+- 🌱 **Learning:** RHCSA
+- 📍 Washington, D.C. area · `yzaojoseph+github [at] gmail.com`
 
 ## Featured projects
 
@@ -68,13 +67,6 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
     <td><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, SQLite"></td>
   </tr>
 </table>
-
-## Hackathons
-
-| Event | Project | Highlights |
-| --- | --- | --- |
-| GullHacks 2026 | [Fix Please](https://fixplease.work) | Built a civic issue reporter that finds who is responsible for a spot and drafts the email |
-| HackUMass XIV | [MealScholar](https://mealscholar.health) | Built a photo food diary with Gemini and USDA FoodData Central |
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=killerfrost22&show_icons=true&theme=algolia&hide_border=true"
