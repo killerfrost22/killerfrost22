@@ -69,9 +69,6 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
 </table>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=killerfrost22&show_icons=true&theme=algolia&hide_border=true"
-alt="Joseph's GitHub stats" />
-  <img height="170"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=killerfrost22&layout=compact&langs_count=8&theme=algolia&hide_border=true"
-alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="Joseph's GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
