@@ -17,7 +17,7 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
 - 🏛️ **Now:** working at **UMD CSIT**
 - 🎓 **Studying:** Cyber Security at the University of Maryland, College Park 🐺
 - 🛠️ **Building:** across the stack (front end, back end and database design), plus data science and machine learning
-- 🏆 **Hackathons:** two prizes at GullHacks 2026 with Fix Please; MealScholar at HackUMass XIV
+- 🏆 **Hackathons:** Fix Please at GullHacks 2026; MealScholar at HackUMass XIV
 - 🌱 **Learning:** Server+
 - 📍 Washington, D.C. area · APIs, coffee and soccer · `yzaojoseph+github [at] gmail.com`
 
@@ -42,7 +42,7 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
     <td width="50%" valign="top">
       <a href="https://fixplease.work"><img src="https://opengraph.githubassets.com/1/killerfrost22/fixplease.work" alt="fixplease.work repository card"></a>
       <h3><a href="https://fixplease.work">Fix Please</a></h3>
-      <p>Photograph a pothole or a dead streetlight, drop a pin, and it works out who is responsible for that spot and drafts the email for you. Two prizes at GullHacks 2026.</p>
+      <p>Photograph a pothole or a dead streetlight, drop a pin, and it works out who is responsible for that spot and drafts the email for you. Built at GullHacks 2026.</p>
       <p><b>TypeScript · Node.js</b> · <a href="https://fixplease.work">Live</a> · <a href="https://devpost.com/software/fixplease">Devpost</a> · <a href="https://github.com/killerfrost22/fixplease.work">Repo</a></p>
     </td>
     <td width="50%" valign="top">
@@ -75,7 +75,7 @@ I'm a full-stack programmer who works mostly in Python and MATLAB. What I enjoy 
 
 | Event | Project | Highlights |
 | --- | --- | --- |
-| GullHacks 2026 | [Fix Please](https://fixplease.work) | Winner, Public Systems &amp; Infrastructure · Winner, MLH Build Your Hackathon A-Team with SpaceXSI |
+| GullHacks 2026 | [Fix Please](https://fixplease.work) | Built a civic issue reporter that finds who is responsible for a spot and drafts the email |
 | HackUMass XIV | [MealScholar](https://mealscholar.health) | Built a photo food diary with Gemini and USDA FoodData Central |
 
 <p align="center">
